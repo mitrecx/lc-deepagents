@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "file_path": "douban_top250.html",
+  "file_size": 5123,
+  "completeness_check": {
+    "has_movie_list": false,
+    "has_pagination": false,
+    "has_movie_count": false,
+    "total_length": 5123,
+    "movie_count": 0
+  },
+  "timestamp": "2026-01-07 17:16:28"
+}
